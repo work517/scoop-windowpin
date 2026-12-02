@@ -1,5 +1,5 @@
 {
-  "version": "3.1.2",
+  "version": "3.2.0",
   "description": "Sticky notes that lock to a specific window and move with it.",
   "homepage": "https://windowpin.com",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://dl.windowpin.com/stable/3.1.2/WindowPin-3.1.2-win-x64.exe#/WindowPin.exe",
-      "hash": "325face4e560a209f5ef125aef3db9761f7f236a73d5c779dc077eadd186eaf1"
+      "url": "https://dl.windowpin.com/stable/3.2.0/WindowPin-3.2.0-win-x64.exe#/WindowPin.exe",
+      "hash": "378326e05e85796b0c205d9fb967024679fbcfe88c45eeacd5cb55bfe83d4a83"
     }
   },
   "bin": "WindowPin.exe",
